@@ -1,0 +1,30 @@
+# Phục hồi chức năng hô hấp – Lượng giá hen phế quản
+
+## Bắt đầu
+
+1. Giải nén toàn bộ thư mục. Mở index.html trong Chrome hoặc Edge. Giữ nguyên các thư mục và tệp đi kèm. Các biểu mẫu, tính điểm, in và xuất Word chạy ngay trong trình duyệt. Liên kết đến tài liệu tham khảo cần Internet.
+2. Nhập mã không định danh, tuổi và tình trạng xác nhận hen. Kiểm tra thời điểm lượng giá theo giờ Việt Nam. Khi người bệnh đang có cơn cấp hoặc nghi chưa ổn định, ưu tiên đánh giá lâm sàng khẩn và xử trí theo quy trình tại cơ sở.
+3. Chọn các phiếu phù hợp. Có thể tìm không dấu hoặc lọc theo nhóm, trạng thái. Danh mục trên điện thoại cuộn ngang. Không yêu cầu hoàn tất cả 23 phiếu.
+4. Điền các mục có dấu sao. Xem kết quả và bấm “Hoàn tất phiếu” để xác nhận. Việc sửa nội dung sẽ chuyển phiếu về bản nháp. Ghi lý do trước khi chọn “Trì hoãn” hoặc “Không áp dụng”.
+5. Dùng “Xem tổng hợp”, “Xuất Word” hoặc lệnh in để lưu PDF. Bản nháp có nhãn riêng. Chọn “Xuất Word phiếu này” ở cuối biểu mẫu nếu cần xuất riêng.
+6. Chọn “Quản lý hồ sơ” để sao lưu hoặc nhập JSON. Bản sao lưu từ mẫu hô hấp 4.2.6 được chuyển thành bản nháp để rà soát, bỏ CAT, GOLD và lựa chọn dự đoán cũ không hỗ trợ. Giữ lại tệp gốc. Kiểm tra từng trường trước khi xác nhận.
+
+## Phạm vi sử dụng
+
+- GINA 2026, bảng 2, áp dụng mục kiểm soát triệu chứng 4 tuần ở người đã xác nhận hen, từ 6 tuổi. Xét tiêu chí SABA khi dùng SABA để cắt cơn. Đánh giá riêng nguy cơ đợt cấp.
+- ACT từ 12 tuổi. Nhập từ phiếu chuẩn mà cơ sở có quyền sử dụng. Khi dùng ICS–formoterol, ICS–SABA hoặc chưa rõ thuốc cắt cơn, ứng dụng chỉ báo tổng điểm và lưu ý giới hạn.
+- Nhật ký PEF có 14 cặp sáng, tối. Dùng cùng thiết bị, lấy giá trị tốt nhất từ ba lần đo mỗi buổi. Chỉ đối chiếu ngưỡng sau khi đủ cả 14 ngày. Kết quả không thể tự xác định hoặc loại trừ hen.
+- Các thang PHCN bổ sung chỉ áp dụng theo tuổi, bệnh cảnh, điều kiện an toàn và quy trình chuyên môn. NEWS2 không dùng để phân độ cơn hen. Không dùng GINA hoặc ACT để xác định mức độ nặng của đợt cấp. Không dùng phần mềm để tự kê đơn hoặc điều chỉnh thuốc.
+- Mở “Nguồn và tài liệu đối chiếu” trên từng phiếu để xem tài liệu. Các bảng ghi nhận bệnh sử, khám và kế hoạch PHCN không phải thang đo đã được chuẩn hóa. Cần đối chiếu với phiếu gốc, điều kiện sử dụng và quy trình cơ sở. Chưa thẩm định lâm sàng độc lập.
+
+## Dữ liệu
+
+Chỉ một hồ sơ hiện tại trong bộ nhớ trình duyệt. Không đồng bộ lên máy chủ. Khi mở bằng tệp cục bộ hoặc chế độ riêng tư, khả năng lưu có thể phụ thuộc trình duyệt. Trước khi tạo hồ sơ mới, chuyển thiết bị hoặc xóa dữ liệu trình duyệt, hãy sao lưu. JSON và báo cáo không mã hóa. Không nhập thông tin định danh thật trên thiết bị dùng chung. Sao lưu JSON nếu cần di chuyển giữa bản web và bản ngoại tuyến.
+
+## Nguồn chính
+
+- GINA Summary Guide 2026, bảng 2. https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=12
+- GINA Strategy Report 2026, bảng 1-2 và phần kiểm soát triệu chứng. https://ginasthma.org/2026-gina-strategy-report/
+- Bộ Y tế, Quyết định 1851/QĐ-BYT năm 2020, hướng dẫn chẩn đoán và điều trị hen phế quản người lớn và trẻ em từ 12 tuổi. Liên kết ở phiếu GINA.
+- American Thoracic Society, ACT. https://www.thoracic.org/members/assemblies/assemblies/srn/questionaires/act.php
+- Bản phát triển từ mẫu PHCN Hô hấp v4.2.6 của Truong Anh do người dùng cung cấp. Phông Inter có giấy phép SIL OFL trong thư mục fonts.

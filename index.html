@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#115ad7">
+<title>Hen phế quản · PHCN Hô hấp</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="mark.svg">
+<script src="clinical.js" defer></script><script src="docx.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+ <div class="logo"><img src="mark.svg" width="42" height="42" alt="">PHCN <span>Hô hấp</span></div>
+ <div class="tools">
+ <span id="saved" role="status"></span>
+ <div class="pop">
+ <button id="manage" aria-expanded="false" aria-controls="ops" aria-label="Quản lý hồ sơ"><i data-i="folder"></i><span>Quản lý hồ sơ</span><i data-i="chev"></i></button>
+ <div class="popup" id="ops" hidden>
+ <button id="backup"><i data-i="download"></i>Sao lưu JSON</button>
+ <button id="restore"><i data-i="upload"></i>Nhập hồ sơ JSON</button>
+ <button id="print"><i data-i="print"></i>In / lưu PDF</button>
+ <button id="guide"><i data-i="help"></i>Hướng dẫn sử dụng</button>
+ </div></div>
+ <button class="primary" id="word"><i data-i="download"></i>Xuất Word</button>
+ </div>
+</div></header>
+<input hidden type="file" id="file" accept=".json,application/json">
+<main class="wrap">
+ <section class="hero">
+  <div class="lead">
+  <div class="kicker">Phục hồi chức năng</div>
+  <h1>Lượng giá hen phế quản</h1>
+  <button id="summary"><i data-i="chart"></i>Xem tổng hợp</button>
+  </div>
+  <div class="stats">
+   <div class="donut"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" stroke="#ffffff44"/><circle id="arc" cx="50" cy="50" r="45" stroke="#fff" pathLength="100" stroke-dasharray="0 100"/></svg><b id="pct">0%</b></div>
+   <div class="stats-body"><strong>Tiến độ lượng giá</strong><span><b id="progress">0/23</b> phiếu hoàn tất</span><small id="remaining">Chưa có phiếu đã lưu</small></div>
+  </div>
+ </section>
+ <section class="panel patient">
+  <div class="row">
+   <button class="plain collapse" id="fold" aria-expanded="true" aria-controls="profile"><i data-i="user" class="tile"></i><h2>Thông tin người bệnh</h2><i data-i="chev"></i></button>
+   <button id="reset" class="link"><i data-i="plus"></i>Hồ sơ mới</button>
+  </div>
+  <div id="profile"><div id="patient" class="pg"></div>
+  <div class="flagrow">
+  <label class="switch"><input id="acute" type="checkbox"><span></span>Đang có cơn hen cấp, sốt hoặc tình trạng chưa ổn định</label>
+  <button id="privacy" class="plain"><i data-i="shield"></i>Dữ liệu trên thiết bị</button></div>
+  </div>
+  <div id="patientMini" hidden></div>
+  <div id="alert" class="warning" role="alert" hidden>Ưu tiên đánh giá khẩn. Nếu lơ mơ, lú lẫn, tím tái hoặc phổi im lặng, kích hoạt cấp cứu ngay. Tạm hoãn các nghiệm pháp gắng sức và đo tối đa đến khi người phụ trách xác nhận an toàn.</div>
+ </section>
+ <div id="globalWarning" role="alert" class="warning" hidden></div>
+ <div class="workspace">
+  <aside class="panel" id="aside">
+   <div class="asidetop">
+   <div class="row"><h2>Danh mục lượng giá</h2><span id="number"></span></div>
+   <div class="searchline"><label class="search"><i data-i="search"></i><input type="search" id="search" placeholder="Tìm thang đo…" aria-label="Tìm phiếu đánh giá"></label>
+    <div class="pop"><button id="filter" aria-label="Lọc phiếu" title="Lọc phiếu" aria-expanded="false" aria-controls="filters"><i data-i="filter"></i></button>
+    <div class="popup" id="filters" hidden>
+     <label>Nhóm phiếu<select id="disease"><option value="all">Tất cả</option></select></label>
+     <label>Trạng thái<select id="status"><option value="all">Tất cả trạng thái</option><option value="todo">Chưa đánh giá</option><option value="draft">Đang nhập</option><option value="done">Đã hoàn tất</option><option value="defer">Trì hoãn</option><option value="na">Không áp dụng</option></select></label>
+     <button id="all" class="link">Bỏ bộ lọc</button>
+    </div></div>
+   </div><div id="filtered"></div></div>
+   <nav id="nav" aria-label="Danh mục phiếu"></nav>
+  </aside>
+  <section class="panel" id="detail" aria-label="Phiếu đang mở"></section>
+ </div>
+ <footer><span>PHCN Hô hấp · Phát triển từ mẫu của Truong Anh</span><span>Công cụ hỗ trợ ghi nhận, cần đối chiếu quy trình chuyên môn và phiếu gốc trước khi sử dụng lâm sàng.</span></footer>
+</main>
+<button id="mobileNav" class="primary"><i data-i="grid"></i>Danh mục phiếu</button>
+<dialog id="modal"><div class="row dhead"><h2 id="mt"></h2><button aria-label="Đóng" class="plain" id="close"><i data-i="close"></i></button></div><div id="body"></div><div id="actions"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<section id="printout"></section>
+</body></html>
